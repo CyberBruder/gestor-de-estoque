@@ -68,7 +68,7 @@ A aplicação segue o modelo de arquitetura desacoplada (**Decoupled SPA + REST 
 >
 > 🔻 *Requisições REST / HTTPS (JWT)*
 >
-> ⚙️ **Backend (Clever Cloud)**
+> ⚙️ **Backend (Render)**
 > `Java 17` • `Spring Boot 3` • `Spring Security`
 >
 > 🔻 *Conexão JDBC / SSL*
